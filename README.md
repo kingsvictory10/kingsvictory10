@@ -37,7 +37,7 @@ I use AI tools like Cursor and Claude every day to build faster. Long-term exper
 - **Plan&Do website**: institutional site for a study space, with its own domain. [Live](https://plandoestudos.com.br)
 - **American News Informática**: institutional website delivered for a real client. [Live](https://american-news-vila-lobao.vercel.app)
 - **Ubiratan Morais**: professional website for a consortium sales consultant. [Live](https://ubiratanmorais.vercel.app)
-- **Auralis Flow**: B2B prototype built at the SEBRAE Hackathon with React, Vite, Tailwind CSS and Python
+- **Auralis Flow**: B2B prototype built at the SEBRAE Hackathon with React, Vite, Tailwind CSS and Python. [Live](https://telas-auralis-flow.vercel.app)
 - **Plan&Do App**: management platform for a study space (in development)
 
 ---
